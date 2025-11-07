@@ -1,0 +1,1433 @@
+/*Estilo para todas las paginas*/
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header{
+    width: 100%;
+    height: 160px;
+    background-color: rgb(19, 16, 68);
+    color: white;
+    display: flex;
+}
+/*Menu superior*/
+.nav-superior{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+/*Loguito*/
+.logo{
+    width: 150px;
+    height: 130px;
+    margin-left: 100px;
+}
+/*ASTRONOVA*/
+.nav-superior h2{
+    font-size: 35px;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    background: linear-gradient(90deg,#4f91e7, #8f8933);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+/*--------------------------------------------------Menu de busqueda junto a la lupa y todo------------------------------------------------------------------------------------------*/
+.busqueda{
+    display: flex;
+    align-items: center;
+    margin-left: 135px;
+}
+
+.buscador{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    padding: 2px 10px ;
+    width: 600px;
+    height: 34px;
+    margin-left: 50px;
+    border-top-left-radius: 15px; 
+    border-bottom-left-radius: 15px;
+    border-top-right-radius: 5px; 
+    border-bottom-right-radius: 3px;
+    background-color: #f4f4f5f5;
+    color: rgb(0, 0, 0);
+    text-transform: capitalize;
+}
+
+.boton-buscar{
+    width: 60px;
+    border: none;
+    background-color: #5d85f1d5; 
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 7px;
+    height: 33px;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+}
+
+.boton-buscar:hover{
+   background-color: #686666;
+}
+
+.lupa{
+    font-size: 18px;
+    color: white;
+    line-height: 1;
+}
+/*Apartado de contacto*/
+.info{
+    color: white;
+    margin-left: 245px;
+    font-size: 35px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-decoration: none;
+    letter-spacing: 1px;
+}
+
+body{
+    background: url(../videos/ssVid.net--Splash-de-Agua-UHD-4K-fondo-negro_360p.mp4);
+    height: 100%;
+    overflow-x: hidden;
+    color: white;
+}
+/*---------------------------------------------------------------------------------Menu desplegable-----------------------------------------------------------------------------------*/
+nav{
+    z-index: 1000;
+    width: 100%;
+    max-width: 900px;
+    margin: auto;
+    background-color: #252f66a1;
+    font-size: 20px;
+    border-bottom-left-radius: 15px;
+    border-bottom-right-radius: 15px ;
+}
+
+.menu-horizontal{
+    list-style: none;
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+.menu-horizontal > li > a{
+    display: block;
+    padding: 15px 20px;
+    color: white;
+    text-decoration: none;
+}
+
+
+.menu-horizontal > li:hover{
+    background-color: rgb(21, 45, 53);
+}
+
+.menu-vertical{
+    position: absolute;
+    z-index: 10;
+    display: none;
+    list-style: none;
+    width: 200px;
+    background-color: rgba(44, 66, 175, 0.5);
+}
+
+.menu-horizontal li:hover .menu-vertical{
+    display: block;
+}
+
+.menu-vertical li:hover{
+    background-color: #192122;
+}
+
+.menu-vertical li a{
+    display: block;
+    color: white;
+    padding: 15px 15px 15px 20px;
+    text-decoration: none;
+}
+
+/*Fondo video*/
+#video-fondo {
+  position: fixed;   
+  top: 0;
+  left: 0;
+  width: 100%;     
+  height: 100%;     
+  object-fit: cover;  
+  z-index: -1;      
+}
+/*------------------------------------------------------------------------------Presentacion de empresa--------------------------------------------------------------------------------*/
+
+.bodi{
+content: "";
+inset: 0;
+backdrop-filter: blur(9px);
+-webkit-backdrop-filter: blur(9px);
+z-index: 0;
+padding-bottom: 100px;
+    
+}
+
+
+.presentacion{
+    width: 90%;
+    height: 60vh;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+.logo-medio{
+    width: 30%;
+    border-right: 2px solid white;
+}
+
+
+.texto{
+    width: 500px;
+    height: 523px;
+    color: white;
+    font-size: 20px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    text-shadow: 0 0 10px rgba(233, 219, 18, 0.74);
+    text-align: justify;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: justify;
+    padding: 30px;
+    box-sizing: border-box;
+}
+/*Tipos de productos*/
+.categorias{
+    position: relative;
+    width: 98%;
+    margin: auto;
+    margin-top: 15px;
+    background-color: rgba(32, 34, 34, 0.253);
+    margin-top: 150px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+
+.categorias h3{
+    position: relative;
+    z-index: 1;
+    font-size: 35px;
+    font-weight: bold;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    height: 40px;
+    margin-top: 90px;
+    margin-left: 110px;
+    text-align: center;
+    text-transform: uppercase;
+    text-shadow:  2px 2px 5px rgb(80, 96, 165);
+}
+
+.tipos{
+    position: relative;
+    display: flex;
+    flex-direction: row;
+}
+
+.carta{
+    position: relative;
+    background-color: #6d89a01c;
+    width: 21%;
+    height: 60vh;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    margin: 70px 0 40px 60px;
+    border-radius: 10px;
+    border: 3px solid white;
+    box-shadow: 6px 6px 15px rgba(43, 86, 165, 0.664);;
+}
+
+.carta img{
+    width: 90%;
+    height: 20vh;
+    margin-top: 40px;
+    padding: 10px;
+}
+
+.texto{
+    width: 400px;
+    height: 320px;
+    margin: 0;
+    text-align: justify;
+}
+
+
+
+/*---------------------------------------------------------------------------------FOOTER-----------------------------------------------------------------------------------------------*/
+
+footer {
+  background-color: #222;        
+  color: #fff;                   
+  text-align: center;            
+  padding: 20px 0;               
+  font-family: Arial, sans-serif;
+}
+
+.footer-content {
+  display: flex;
+  flex-direction: column;       
+  align-items: center;
+}
+
+.social-icons {
+  margin-bottom: 10px;          
+}
+
+.social-icons a img {
+  width: 40px;
+  height: 40px;
+  margin: 0 10px;               
+  transition: transform 0.3s;
+}
+
+.social-icons a img:hover {
+  transform: scale(1.2);         
+}
+
+.footer-links {
+  margin-top: 10px;
+}
+
+.footer-links a {
+  color: #fff;
+  text-decoration: none;
+  margin: 0 10px;
+  transition: color 0.3s;
+}
+
+.footer-links a:hover {
+  color: #f39c12;                
+}
+.footer-content {
+margin-bottom: 2%;    
+}
+
+/* Tablets */
+@media (max-width: 992px) {
+  header {
+    flex-direction: column;
+    text-align: center;
+    gap: 1rem;
+  }
+
+  .busqueda {
+    justify-content: center;
+    margin: 0 auto;
+  }
+
+  .presentacion {
+    flex-direction: column;
+  }
+
+  .logo-medio {
+    border: none;
+    padding: 0;
+  }
+
+  .texto {
+    text-align: center;
+  }
+
+  .menu-horizontal {
+    flex-wrap: wrap;
+  }
+}
+
+/* Móviles */
+@media (max-width: 600px) {
+  header {
+    padding: 1rem;
+  }
+
+  .nav-superior h2 {
+    font-size: 1.5rem;
+    text-align: center;
+  }
+
+  .busqueda {
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+  }
+
+  .buscador {
+    width: 90%;
+    font-size: 0.9rem;
+  }
+
+  .boton-buscar {
+    width: 80%;
+    border-radius: 10px;
+  }
+
+  .info {
+    font-size: 1.2rem;
+    text-align: center;
+  }
+
+  .categorias h3 {
+    font-size: 1.5rem;
+    margin: 20px 0;
+  }
+
+  .carta {
+    width: 85%;
+  }
+
+  .footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .footer-content {
+    gap: 0.5rem;
+  }
+}
+
+
+
+
+/*---------------------------------------------------------------------------------CARGA-----------------------------------------------------------------------------------------------*/
+/*Main de cargas*/
+.cargasolo {
+    display: flex;
+    justify-content: center; /* centra horizontalmente */
+    align-items: center;     /* centra verticalmente */
+    height: 100vh;           /* ocupa toda la altura de la ventana */
+    margin: 0;
+    background-color: rgb(19, 16, 68);  /* opcional: color de fondo */
+}
+/*Imagen*/
+.SnackImagen {
+    width: 150px; /* ajusta el tamaño a tu gusto */
+    animation: girar 2s linear infinite; /* animación de giro */
+}
+/*Animacion de giro 360º super chachi piruli 3d 4k 290fps 6D tambien*/
+@keyframes girar {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+
+/*-------------------------------------HTML BEBIDAS--------------------------------------*/
+
+.entrada{
+    background-color: #314547;
+    background: url(/img/fondos_body/bebidas_fondo.png);
+    background-size: cover;
+    background-attachment: fixed;
+    height: 85vh;
+}
+
+.entrada::before{
+    content: '';
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 2); 
+    z-index: -1;
+}
+
+.entrada h3{
+    text-align: center;
+    font-size: 50px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: white;
+    padding-top: 50px;
+    text-shadow: 2px 2px 5px black;
+    text-transform: uppercase;
+    margin: auto;
+}
+
+.texto_bebidas{
+    width: 80%;
+    height: 70vh;
+    margin: auto;
+    margin-top: 40px;
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.texto_bebidas h1{
+    text-align: center;
+    font-size: 35px;
+    padding: 10px;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    color: rgba(103, 178, 240, 0.719);
+    text-shadow: 2px 2px 5px rgb(0, 0, 0);
+
+
+}
+
+.texto_bebidas p{
+    font-size: 28px;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    line-height: 1.6;
+    width: 70%;
+    font-family: Georgia, Times, 'Times New Roman', serif
+}
+
+
+.texto_bebidas h2{
+    text-align: center;
+    font-size: 23px;
+    padding: 15px;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.bebidas_tipos{
+    width: 100%;
+    min-height: 100vh;
+    padding-bottom: 100px;
+    display: flex;
+    flex-direction: column;
+    background: linear-gradient(180deg, rgba(0, 0, 0, 0.37) 20%, rgba(121, 21, 141, 0.63), rgba(0, 0, 0, 0.644));
+}
+
+
+.bebidas_tipos h3{
+    font-size: 40px;
+    text-align: center;
+    margin-top: 50px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    text-shadow: 2px 2px 5px rgb(153, 135, 135);
+    font-style: italic;
+}
+
+.gaseosas, .no_gas, .con_cafeina{
+    width: 85%;
+    height: 60vh;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 70px;
+    margin-top: 90px;
+    flex-wrap: wrap;
+
+}
+
+.tarjeta_bebidas{
+    width: 350px;
+    height: 550px;
+    max-height: 900px;
+    background-color: rgba(175, 37, 37, 0);
+    margin: 0 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(147, 23, 204, 0.61);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 15px;
+    border: 4px solid white;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.tarjeta_bebidas:hover{
+    transform: scale(1.05);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+.tarjeta_bebidas img{
+    width: 240px;
+    height: 250px;
+    margin-top: 10px;
+}
+
+.tarjeta_bebidas h4{
+    font-size: 20px;
+    color: white;
+    text-align: center;
+    margin-top: 20px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    text-shadow: 2px 2px 5px rgb(0, 0, 0);
+}
+
+.tarjeta_bebidas p{
+    width: 90%;
+    font-size: 16px;
+    color: white;
+    text-align: justify;
+    margin-top: 25px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    line-height: 1.4;
+}
+
+
+.carta_frutas{
+    width: 350px;
+    height: 500px;
+    background-color: rgba(175, 37, 37, 0);
+    margin: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(147, 23, 204, 0.61);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 15px;
+    border: 4px solid white;
+}
+.carta_frutas img {
+     width: 240px;
+    height: 250px;
+    margin-top: 10px;
+}
+
+
+
+
+/*-------------------------------------HTML ACERCA DE--------------------------------------*/
+
+.fondo_acerca_de{
+    background: url(/img/fondos_body/fondo_acercade.png);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    min-height: 100vh;
+}
+
+.fondo_acerca_de h1{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 37px;
+    text-align: center;
+    padding: 10px;
+    margin-top: 35px;
+}
+
+.content{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.seccion1, .seccion2, .seccion3{
+    padding: 40px;
+    margin: 35px;
+    background-color: #292c316c;
+    width: 60%;
+    border-radius: 10px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.seccion1:hover, .seccion2:hover, .seccion3:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 20px rgba(185, 179, 179, 0.459);
+}
+
+.seccion1 h2, .seccion2 h2, .seccion3 h2{
+    font-size: 25px;
+    font-family: Tahoma;
+    letter-spacing: 2px;
+    margin: 10px;
+    text-align: center;
+}
+
+.seccion1 p, .seccion2 p, .seccion3 p{
+    width: 80%;
+    margin: auto;
+    margin-top: 35px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 17px;
+    text-align: justify;
+}
+
+
+
+/*-------------------------------------HTML PROVEEDORES--------------------------------------*/
+
+.fondo_proveedor{
+    background: url(/img/fondos_body/fondo_acercade.png);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    min-height: 100vh;
+    position: relative;
+}
+
+.fondo_proveedor h1{
+    text-align: center;
+    padding: 20px;
+    margin-top: 50px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.proveedor, .beneficios{
+    width: 60%;
+    padding: 40px;
+    margin: 20px;
+}
+
+
+/*-------------------------------------HTML PROVEEDORES--------------------------------------*/
+footer {
+    display: flex;
+    justify-content: space-between; /* separa logo, contacto y mapa */
+    align-items: flex-start;         /* alineación vertical */
+    background-color: rgb(15, 14, 43);
+    color: white;
+    padding: 20px;
+    flex-wrap: wrap;    
+    position: relative;
+    z-index: 10;             /* se adapta a pantallas pequeñas */
+}
+
+/* Logo */
+.logofooter img {
+    max-width: 320px;
+}
+
+/* Contacto */
+.contactofooter {
+    text-align: center;
+}
+
+/* Contenedor de redes */
+.contactofooter .redes {
+    display: flex;             /* pone los logos en horizontal */
+    justify-content: center;   /* centra los logos */
+    gap: 15px;                 /* espacio entre los logos */
+    margin-top: 10px;
+}
+
+/* Logos individuales */
+.contactofooter .redes img {
+    width: 125px;
+    height: 125px;
+}
+
+/* Mapa */
+.Mapa {
+    text-align: center;
+}
+
+
+/*-------------------------------------CSS FRUTAS--------------------------------------*/
+
+.entrada_fruta{
+    background-color: #2a8d37;
+    background: url(/img/fondos_body/fondo_frutas.png);
+    background-size: cover;
+    background-attachment: fixed;
+    height: 85vh;
+}
+
+.entrada_fruta::before{
+    content: '';
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 2); 
+    z-index: -1;
+}
+
+.entrada_fruta h3{
+    text-align: center;
+    font-size: 50px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: white;
+    padding-top: 50px;
+    text-shadow: 2px 2px 5px black;
+    text-transform: uppercase;
+    margin: auto;
+}
+
+.texto_fruta{
+    width: 80%;
+    height: 70vh;
+    margin: auto;
+    margin-top: 40px;
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.texto_fruta h1{
+    text-align: center;
+    font-size: 35px;
+    padding: 10px;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    color: rgba(61, 184, 91, 0.719);
+    text-shadow: 2px 2px 5px rgb(0, 0, 0);
+
+
+}
+
+.texto_fruta p{
+    font-size: 28px;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    line-height: 1.6;
+    width: 70%;
+    font-family: Georgia, Times, 'Times New Roman', serif
+}
+
+
+.texto_fruta h2{
+    text-align: center;
+    font-size: 23px;
+    padding: 15px;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.fruta_tipos{
+    width: 100%;
+    min-height: 100vh;
+        padding-bottom: 100px;
+    display: flex;
+    flex-direction: column;
+    background: linear-gradient(180deg, rgba(0, 0, 0, 0.37) 20%, rgba(64, 182, 53, 0.63), rgba(0, 0, 0, 0.644));
+}
+
+
+.fruta_tipos h3{
+    font-size: 40px;
+    text-align: center;
+    margin-top: 50px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    text-shadow: 2px 2px 5px rgb(153, 135, 135);
+    font-style: italic;
+}
+
+.gaseosas, .no_gas, .con_cafeina{
+    width: 85%;
+    height: 60vh;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 70px;
+    margin-top: 90px;
+    flex-wrap: wrap;
+
+}
+
+.tarjeta_fruta{
+    width: 350px;
+    height: 500px;
+    background-color: rgba(175, 37, 37, 0);
+    margin: 0 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(147, 23, 204, 0.61);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 15px;
+    border: 4px solid white;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.tarjeta_fruta:hover{
+    transform: scale(1.05);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+.tarjeta_fruta img{
+    width: 240px;
+    height: 250px;
+    margin-top: 10px;
+}
+
+.tarjeta_fruta h4{
+    font-size: 20px;
+    color: white;
+    text-align: center;
+    margin-top: 20px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    text-shadow: 2px 2px 5px rgb(0, 0, 0);
+}
+
+.tarjeta_fruta p{
+    width: 90%;
+    font-size: 16px;
+    color: white;
+    text-align: justify;
+    margin-top: 25px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    line-height: 1.4;
+}
+
+
+.carta_frutas{
+    width: 350px;
+    height: 500px;
+    background-color: rgba(175, 37, 37, 0);
+    margin: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(147, 23, 204, 0.61);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 15px;
+    border: 4px solid white;
+}
+.carta_frutas img {
+     width: 240px;
+    height: 250px;
+    margin-top: 10px;
+}
+
+/*-------------------------------------CSS Contacto--------------------------------------*/
+.container {
+    width: 100%;
+    max-width: 600px;
+    background-color: #dfdada;
+    padding: 50px;
+    border-radius: 8px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+    margin: auto;
+    margin-top: 35px;
+    margin-bottom: 35px;
+    
+}
+
+h1 {
+  text-align: center;
+  color: #333333;
+  margin-bottom: 20px;
+}
+
+.order-form section {
+  margin-bottom: 20px;
+}
+
+.order-form h2 {
+  color: #302d2d;
+  font-size: 1.2em;
+  margin-bottom: 10px;
+}
+
+.order-form label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 5px;
+  color: #333333;
+}
+
+.order-form input[type="text"],
+.order-form input[type="email"],
+.order-form input[type="tel"],
+.order-form input[type="number"],
+.order-form select,
+.order-form textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #6d6868;
+  border-radius: 5px;
+  font-size: 1em;
+}
+
+.order-form textarea {
+  resize: vertical;
+}
+
+.compra {
+  width: 100%;
+  padding: 15px;
+  font-size: 1.1em;
+  color: #f0f0f0;
+  background-color: #10a515;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+ 
+}
+
+.submit-btn:hover {
+  background-color: #45a049;
+}
+
+.fondo{
+background-color: #6995d6;
+}
+
+/*-------------------------------------Sección de Comida--------------------------------------*/
+.entrada_comida{
+    background-color: #314547;
+    background: url(/img/fondos_body/comi_fondo.png);
+    background-size: cover;
+    background-attachment: fixed;
+    height: 85vh;
+}
+
+.entrada_comida::before{
+    content: '';
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 2); 
+    z-index: -1;
+}
+
+.entrada_comida h3{
+    text-align: center;
+    font-size: 50px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: white;
+    padding-top: 50px;
+    text-shadow: 2px 2px 5px black;
+    text-transform: uppercase;
+    margin: auto;
+}
+
+.texto_comida{
+    width: 80%;
+    height: 70vh;
+    margin: auto;
+    margin-top: 40px;
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.texto_comida h1{
+    text-align: center;
+    font-size: 35px;
+    padding: 10px;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    color: rgba(194, 138, 16, 0.719);
+    text-shadow: 2px 2px 5px rgb(0, 0, 0);
+
+
+}
+
+.texto_comida p{
+    font-size: 28px;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    line-height: 1.6;
+    width: 70%;
+    font-family: Georgia, Times, 'Times New Roman', serif
+}
+
+
+.texto_comida h2{
+    text-align: center;
+    font-size: 23px;
+    padding: 15px;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.comidas_tipos{
+    width: 100%;
+    min-height: 100vh;
+    padding-bottom: 100px;
+    display: flex;
+    flex-direction: column;
+    background: linear-gradient(180deg, rgba(0, 0, 0, 0.37) 20%, rgba(170, 120, 13, 0.63), rgba(0, 0, 0, 0.644));
+}
+
+
+.comidas_tipos h3{
+    font-size: 40px;
+    text-align: center;
+    margin-top: 50px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    text-shadow: 2px 2px 5px rgb(153, 135, 135);
+    font-style: italic;
+}
+
+.gaseosas, .no_gas, .con_cafeina{
+    width: 85%;
+    height: 60vh;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 70px;
+    margin-top: 90px;
+    flex-wrap: wrap;
+
+}
+
+.tarjeta_comidas{
+    width: 350px;
+    height: 500px;
+    background-color: rgba(175, 37, 37, 0);
+    margin: 0 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(147, 23, 204, 0.61);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 15px;
+    border: 4px solid white;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.tarjeta_comida:hover{
+    transform: scale(1.05);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+.tarjeta_comida img{
+    width: 240px;
+    height: 250px;
+    margin-top: 10px;
+}
+
+.tarjeta_comida h4{
+    font-size: 20px;
+    color: white;
+    text-align: center;
+    margin-top: 20px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    text-shadow: 2px 2px 5px rgb(0, 0, 0);
+}
+
+.tarjeta_comida p{
+    width: 90%;
+    font-size: 16px;
+    color: white;
+    text-align: justify;
+    margin-top: 25px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    line-height: 1.4;
+}
+
+
+.carta_frutas{
+    width: 350px;
+    height: 500px;
+    background-color: rgba(175, 37, 37, 0);
+    margin: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(147, 23, 204, 0.61);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 15px;
+    border: 4px solid white;
+}
+.carta_frutas img {
+     width: 240px;
+    height: 250px;
+    margin-top: 10px;
+}
+
+
+
+/*---------------------------------------------------------Seccion Scnacks-------------------------------------------------------------------*/
+.entrada_snacks{
+    background-color: #314547;
+    background: url(/img/fondos_body/Fondo_Snacks.png);
+    background-size: cover;
+    background-attachment: fixed;
+    height: 85vh;
+}
+
+.entrada_snacks::before{
+    content: '';
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 2); 
+    z-index: -1;
+}
+
+.entrada_snacks h3{
+    text-align: center;
+    font-size: 50px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: white;
+    padding-top: 50px;
+    text-shadow: 2px 2px 5px black;
+    text-transform: uppercase;
+    margin: auto;
+}
+
+.texto_snacks{
+    width: 80%;
+    height: 70vh;
+    margin: auto;
+    margin-top: 40px;
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.texto_snacks h1{
+    text-align: center;
+    font-size: 35px;
+    padding: 10px;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    color: rgba(194, 138, 16, 0.719);
+    text-shadow: 2px 2px 5px rgb(0, 0, 0);
+
+
+}
+
+.texto_snacks p{
+    font-size: 28px;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    line-height: 1.6;
+    width: 70%;
+    font-family: Georgia, Times, 'Times New Roman', serif
+}
+
+
+.texto_snacks h2{
+    text-align: center;
+    font-size: 23px;
+    padding: 15px;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.snacks_tipos{
+    width: 100%;
+    min-height: 100vh;
+    padding-bottom: 100px;
+    display: flex;
+    flex-direction: column;
+    background: linear-gradient(180deg, rgba(0, 0, 0, 0.37) 20%, rgba(216, 197, 28, 0.63), rgba(0, 0, 0, 0.644));
+}
+
+
+.snacks_tipos h3{
+    font-size: 40px;
+    text-align: center;
+    margin-top: 50px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    text-shadow: 2px 2px 5px rgb(153, 135, 135);
+    font-style: italic;
+}
+
+.gaseosas, .no_gas, .con_cafeina{
+    width: 85%;
+    height: 60vh;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 70px;
+    margin-top: 90px;
+    flex-wrap: wrap;
+
+}
+
+.tarjeta_snacks{
+    width: 350px;
+    height: 500px;
+    background-color: rgba(175, 37, 37, 0);
+    margin: 0 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(147, 23, 204, 0.61);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 15px;
+    border: 4px solid white;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.tarjeta_snacks:hover{
+    transform: scale(1.05);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+.tarjeta_snacks img{
+    width: 240px;
+    height: 250px;
+    margin-top: 10px;
+}
+
+.tarjeta_snacks h4{
+    font-size: 20px;
+    color: white;
+    text-align: center;
+    margin-top: 20px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    text-shadow: 2px 2px 5px rgb(0, 0, 0);
+}
+
+.tarjeta_snacks p{
+    width: 90%;
+    font-size: 16px;
+    color: white;
+    text-align: justify;
+    margin-top: 25px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    line-height: 1.4;
+}
+
+
+.carta_frutas{
+    width: 350px;
+    height: 500px;
+    background-color: rgba(175, 37, 37, 0);
+    margin: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(147, 23, 204, 0.61);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 15px;
+    border: 4px solid white;
+}
+.carta_frutas img {
+     width: 240px;
+    height: 250px;
+    margin-top: 10px;
+}
+/*-------------------------------------Solicitud--------------------------------------*/
+body.fondo_solicitud {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    flex-direction: column; /* Apila elementos verticalmente */
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(-45deg, #1e3c72, #2a5298, #1a2980, #26a0da);
+    background-size: 400% 400%;
+    animation: fondoSolicitudGradient 10s ease infinite;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+/* Animación del fondo */
+@keyframes fondoSolicitudGradient {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+/* Contenedor del logo y texto */
+.fondo_solicitud .logo_1 {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+/* Logo */
+.fondo_solicitud .logo {
+    width: 250px;
+    height: auto;
+    transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+/* Efecto al pasar el ratón por el logo */
+.fondo_solicitud .logo:hover {
+    transform: scale(1.05);
+    filter: brightness(1.2);
+}
+
+/* Texto principal */
+.fondo_solicitud .realizado {
+    color: white;
+    font-size: 1.8em;
+    font-weight: bold;
+    text-shadow: 0 0 10px rgba(255,255,255,0.3);
+}
+
+/* Texto de volver */
+.fondo_solicitud .volver {
+    color: rgba(255,255,255,0.8);
+    font-size: 1em;
+    margin-top: 20px;
+    font-style: italic;
+}
